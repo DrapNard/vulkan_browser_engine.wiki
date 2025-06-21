@@ -33,7 +33,7 @@ The engine is structured into several core modules:
 
 ## Documentation
 
-- [Architecture Overview](docs/ARCHITECTURE.md)
+- [Architecture Overview](Architecture)
 - [API Reference](docs/API.md)
 - [Contributing Guide](docs/CONTRIBUTING.md)
 - [Deployment Guide](docs/DEPLOYMENT.md)
